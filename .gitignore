@@ -1,0 +1,12 @@
+# Python virtual environments
+myenv/
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Training artifacts / large files
+*.h5
+*.keras
+*.weights.h5
